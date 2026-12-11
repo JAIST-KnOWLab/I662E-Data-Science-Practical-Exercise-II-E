@@ -6,7 +6,7 @@ Welcome! This repository is a **self-paced, modular reference library** covering
 - **Plain-English explanations:** Every concept, model, statistical test, and parameter is explained in simple everyday language before showing code.
 - **Step-by-step practice with instant checks:**
   - Short **Try It Yourself** prompts inside tutorials include a clickable **`Click to check your answer`** toggle right underneath.
-  - End-of-module exercises progress from **Level 1 (Warm-Up)** → **Level 2 (Guided fill-in-the-blank + `assert` self-check)** → **Level 3 (Challenge)**, with full step-by-step worked solutions.
+  - End-of-module exercises progress from **Level 1 (Warm-Up)** → **Level 2 (Guided templates + `assert` self-check)** → **Level 3 (Challenge)**, with full step-by-step worked solutions.
 
 ---
 
@@ -53,8 +53,8 @@ You do **not** have to read every notebook from start to finish — jump straigh
 1. **`NameError: name 'df' is not defined` (or `np` / `pd` is not defined):**
    - Colab executes cells one by one in memory. If you jump straight to the middle of a notebook without running the top setup cell first, variables won't exist yet!
    - **Fix:** Click **Runtime → Run before** (or **Runtime → Run all**) in the top menu.
-2. **`SyntaxError` or `TypeError` on `___` inside Practice Problems:**
-   - **Level 2 Guided Practice** cells intentionally contain `___` blanks for you to replace with your own code! Fill in every `___` before running that cell and its Self-Check cell.
+2. **`⏳ Replace None ...` message on Guided Practice / Self-Check cells:**
+   - Practice cells safely default to `None` so **Runtime → Run all** never crashes! Follow the `# Template:` hints directly above each `None`, fill in your code, and re-run the cell and its Self-Check.
 3. **Something looks out of sync after editing many cells:**
    - **Fix:** Click **Runtime → Restart session and run all** to get a clean run from Cell 1.
 
