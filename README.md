@@ -51,16 +51,17 @@ You do **not** have to read every notebook from start to finish — jump straigh
 
 ---
 
-## Environment Setup
+## Environment Setup (Automatic Inside Every Notebook!)
 
-Install the standard Python Data Science packages once in your Conda or virtual environment:
+Every notebook begins with an **auto-install cell**:
 
-```bash
-pip install -r requirements.txt
-# or: pip install numpy pandas matplotlib seaborn scikit-learn scipy statsmodels jupyter
+```python
+%pip install -q -r requirements.txt
 ```
 
-Then open this `Optional_Materials/` folder in **VS Code** or **JupyterLab**, select your Python interpreter/kernel in the top-right corner, and run cells from top to bottom (`Shift + Enter`).
+Simply open this `Optional_Materials/` folder in **VS Code** or **JupyterLab**, select your Python kernel in the top-right corner, and run cells from top to bottom (`Shift + Enter`) — any missing libraries will be installed automatically into your active kernel!
+
+*(Optional: if you prefer installing via terminal beforehand, you can also run `pip install -r requirements.txt`.)*
 
 ---
 
